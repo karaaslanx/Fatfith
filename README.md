@@ -1,17 +1,21 @@
-# Sağlık Takip
+# Fatfith
 
-Haftalık egzersiz, alışkanlık, kilo, ölçü ve tansiyon takibi için tek dosyalık web uygulaması.
+Ev antrenmanı, esneme, Tai Chi ve ölçüm takibi için Türkçe web uygulaması. Hareket canlandırmaları, haftalık ve aylık rapor içerir.
 
-## Çalıştırma
+## Yayınlama
 
-`index.html` dosyasını tarayıcıda açın. Kurulum gerekmez.
+**Settings → Pages → Deploy from a branch → main / (root)**
 
-GitHub Pages ile yayınlamak için: **Settings → Pages → Deploy from a branch → main / (root)**.
+## Hesap ve gizlilik
 
-## Veriler
-
-Kayıtlar yalnızca kullandığınız tarayıcıda saklanır, bu depoya veya bir sunucuya gönderilmez. İlerleme sekmesinden yedek alabilirsiniz. Yedek metnini bu depoya koymayın.
+- Kullanıcı adı ve şifre cihazda oluşturulur. Hiçbir sunucuya veya bu depoya gönderilmez.
+- Kayıtlar, şifreden türetilen anahtarla (PBKDF2-SHA-256, AES-256-GCM) şifrelenip tarayıcıda saklanır.
+- Adresi bilen herkes boş giriş ekranını açabilir, ama sizin kayıtlarınızı göremez.
+- Şifre sıfırlanamaz. Cihazlar arasında eşitleme yoktur; Hesap bölümünden şifreli yedek alınabilir.
+- Yedek dosyasını bu depoya koymayın.
 
 ## Uyarı
 
-Bu uygulama tıbbi cihaz değildir ve doktor tavsiyesinin yerini tutmaz.
+Tıbbi cihaz değildir, doktor tavsiyesinin yerini tutmaz.
+
+Yazı tipi: Archivo (SIL Open Font License, FONT-LICENSE.txt).
